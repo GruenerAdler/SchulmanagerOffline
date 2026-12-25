@@ -12,7 +12,6 @@ import { defaultSettings } from "../utils/defaultSettings";
 import { checkForUpdate, downloadAndOpenFile, DownloadPressHandler } from '../utils/DownloadHandler';
 import { injectJavaScript } from '../utils/injectJS';
 import { getJWT, Login } from '../utils/JWTHandler';
-
 const CURRENT_VERSION = "0.2.1"; //TODO: updaten!! UND in app.json
 
 
@@ -115,7 +114,6 @@ let tomorrow = new Date();
 tomorrow.setDate(tomorrow.getDate() + 1);
 const date = tomorrow.toISOString().split('T')[0];
 const uri = `https://login.schulmanager-online.de/#/modules/schedules/view//?start=${date}`;
-console.log(uri);
   const allowedHost = "login.schulmanager-online.de";
   // {---APP---}
   return (

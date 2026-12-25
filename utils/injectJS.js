@@ -46,7 +46,7 @@ function fixStuff() {
   //Tooltips
   document.querySelectorAll(".lesson-cell").forEach(el => {
     el.querySelectorAll(".fa-info-circle").forEach(child => {
-      child.style.setProperty('padding-right', '15px', 'important');
+      child.style.setProperty('right', '7%', 'important');
     });
   });
 
