@@ -12,7 +12,7 @@ import { defaultSettings } from "../utils/defaultSettings";
 import { checkForUpdate, downloadAndOpenFile, DownloadPressHandler } from '../utils/DownloadHandler';
 import { injectJavaScript } from '../utils/injectJS';
 import { getJWT, Login } from '../utils/JWTHandler';
-const CURRENT_VERSION = "0.2.1"; //TODO: updaten!! UND in app.json
+const CURRENT_VERSION = "1.0.0"; //TODO: updaten!! UND in app.json
 
 
 function Home() {
