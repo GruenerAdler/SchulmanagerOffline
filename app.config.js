@@ -1,9 +1,9 @@
 import config from "./app.json";
 
-const isDev = process.env.EAS_BUILD !== "true";
+const isDev = process.env.APP_VARIANT === "development";
 
 config.expo.name = isDev
-  ? "DEVmanagerOffline"
+  ? "DEV SchulmanagerOffline"
   : "SchulmanagerOffline";
 
 config.expo.android.package = isDev

@@ -54,7 +54,6 @@ Das Projekt basiert auf **React Native** und **Expo**.
 ### Lokal starten
 
 ```bash
-npm install
 npx expo run:android
 ```
 
