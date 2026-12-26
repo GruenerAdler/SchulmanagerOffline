@@ -58,7 +58,7 @@ const SettingsMenu = ({ visible, onClose, currentSettings, setSettings, theme })
 
         return brightness > 155 ? "#000" : "#fff";
     };
-    if (!visible) return;
+    if (!visible || !currentSettings) return null;
   return (
     <View style={{
       position: "absolute",

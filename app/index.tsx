@@ -75,8 +75,10 @@ function Home() {
   const loadSettings = async () => {
     try {
         const data = await AsyncStorage.getItem("Settings");
-        setSettings(data ? JSON.parse(data) : defaultSettings)
-        if (!data) await AsyncStorage.setItem("Settings", JSON.stringify(defaultSettings));
+        const savedSettings = data ? JSON.parse(data) : {};
+        const settings = { ...defaultSettings, ...savedSettings };
+        setSettings(settings);
+        if (!data) await AsyncStorage.setItem("Settings", JSON.stringify(settings));
     } catch (e) {
         console.log("LoadSettings Error:", e);
         return null;

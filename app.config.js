@@ -1,13 +1,14 @@
-import config from "./app.json";
+export default ({ config }) => {
+  const isDev = process.env.APP_VARIANT === "development";
 
-const isDev = process.env.APP_VARIANT === "development";
-
-config.expo.name = isDev
-  ? "DEV SchulmanagerOffline"
-  : "SchulmanagerOffline";
-
-config.expo.android.package = isDev
-  ? "com.grueneradler.SchulmanagerOffline.dev"
-  : "com.grueneradler.SchulmanagerOffline";
-
-export default config;
+  return {
+    ...config,
+    name: isDev ? "DEV SchulmanagerOffline" : "SchulmanagerOffline",
+    android: {
+      ...config.android,
+      package: isDev
+        ? "com.grueneradler.SchulmanagerOffline.dev"
+        : "com.grueneradler.SchulmanagerOffline",
+    },
+  };
+};

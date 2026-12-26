@@ -31,11 +31,15 @@ export default function Slider({
   theme,
   CustomColor
 }) {
+  const color = typeof CustomColor === "string" && /^#[\da-f]{6}$/i.test(CustomColor)
+    ? CustomColor
+    : "#2f608b";
+
   return (
-    <View style={[styles.container, {backgroundColor: CustomColor}]}>
+    <View style={[styles.container, {backgroundColor: color}]}>
       {options.map((opt) => {
         const active = value === opt.value;
-        const {h, s, l} = hexToHslDarkened(CustomColor, 0.1)
+        const {h, s, l} = hexToHslDarkened(color, 0.1)
         return (
           <Pressable
             key={opt.value}
