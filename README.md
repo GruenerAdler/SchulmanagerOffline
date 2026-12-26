@@ -4,9 +4,16 @@ SchulmanagerOffline ist eine inoffizielle Android-App, die die mobile Nutzung vo
 
 Das Projekt wird privat von GruenerAdler entwickelt und ist unabhängig von den Betreibern von Schulmanager Online.
 
----
+> [!NOTE]
+> Der Entwicklungsprozess wurde eingestellt und es steht eine final beta release version zur Verfügung.
 
-## ⚙️ Funktionen
+
+Den Download findest du [hier](#inbox_tray-download)
+
+
+<br/>
+
+## :gear: Funktionen
 
 - Individuell anpassbare Farben
 - Dark Mode
@@ -16,9 +23,9 @@ Das Projekt wird privat von GruenerAdler entwickelt und ist unabhängig von den 
 
 *Der Funktionsumfang kann sich im Laufe der Entwicklung ändern.*
 
----
+<br/>
 
-## ⚠️ Hinweis / Disclaimer
+## :warning: Hinweis / Disclaimer
 
 Diese App steht **in keiner Verbindung zu Schulmanager Online** und wird von dessen Betreibern weder entwickelt noch offiziell unterstützt.
 
@@ -30,26 +37,33 @@ Die Nutzung erfolgt auf eigene Verantwortung:
 
 Die App verändert das Verhalten und die Darstellung einer externen Website. Es kann daher jederzeit zu Einschränkungen oder Fehlfunktionen kommen, insbesondere wenn Schulmanager Online Änderungen an seiner Website vornimmt.
 
----
+<br/>
 
-## 📱 Nutzung
+## :iphone: Nutzung
 
 Diese App ist derzeit ausschließlich für den privaten Gebrauch vorgesehen.
 
 Eine öffentliche Weiterverbreitung oder Bereitstellung wird nicht offiziell angeboten. Eine Nutzung außerhalb des vorgesehenen privaten Rahmens erfolgt auf eigene Verantwortung.
 
----
+<br/>
 
-## 🛠️ Entwicklung
+## :inbox_tray: Download
+> [!CAUTION]
+> Mit dem Download bestätigst du, dass du den [Disclaimer](#warning-hinweis--disclaimer) und die Hinweise zur [Nutzung](#iphone-nutzung) gelesen und verstanden hast.
 
-Das Projekt basiert auf **React Native** und **Expo**.
+Den Download findest du [hier](https://github.com/GruenerAdler/SchulmanagerOffline/releases/latest). So funktioniert's:
+1. Scrolle nach ganz unten und lade die .apk herunter.
+2. Öffne die .apk
+3. Eventuell musst du festlegen, dass der Browser "Apps von unbekannten Quellen" installieren darf. Stelle dies bei bedarf in den Einstellungen ein.
+4. Klicke auf installieren
+5. Google Play Protect verhindert die installation. Um dies zu umgehen, klicke auf "Weitere Details" und auf "Trotzdem installieren"
+6. Die App ist nun installiert!
 
-### Voraussetzungen
+<br/>
 
-- Node.js
-- npm
-- Expo CLI
-- Android SDK für lokale Android-Builds
+## :hammer_and_wrench: Entwicklung
+
+Befehle für die Entwicklung (kann ignoriert werden)
 
 ### Lokal starten
 
